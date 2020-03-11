@@ -3,7 +3,7 @@ Commit code:
     => ex: [Add]_Design Template Trang Quan Ly
 2) [Update]_Modify Something which exists in source code.
     => ex: [Update]_Thay Doi Font Chu Trang Chu
-3) [CleanCode]_Refactor or clean code for methods
-    => [CleanCode]_Cach Hien Thi Danh Sach Khoa Hoc
-4) [Fix]_Issue Name 
+3) [Fix]_Issue Name 
     => [Fix]_Button Apply Khong Hoat Dong
+4) [Delete]_File/Folder....
+    => [Fix]_Files không sử dụng
