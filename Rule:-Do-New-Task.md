@@ -5,7 +5,9 @@
 3) Cuối ngày, hãy commit nhánh mới của mình + code mới lên.
 
 4) Sau khi xong task + test ok. Check 2 việc:
-  4.1) Tất cả commit trong nhánh hiện tại đã được push lên chưa. Nếu chưa thì Push commit lên server
-  4.2) Trong nhánh hiện tại có file nào đang ở trạng thái modify hay không. Nếu là file dư thừa, không cần phải commit code thì hãy revert lại.
+  - Tất cả commit trong nhánh hiện tại đã được push lên chưa. Nếu chưa thì Push commit lên server
+  - Trong nhánh hiện tại có file nào đang ở trạng thái modify hay không. Nếu là file dư thừa, không cần phải commit code thì hãy revert lại.
+  - Sau khi check 2 việc trên, hãy switch/checkout sang nhánh mình muốn PR vào (vd Development). Và Pull Code mới nhất từ nhánh này về.
 
+5) Switch/checkout sang nhánh mình đang làm task. Merge code từ nhánh muốn PR vào nhánh mình trước(việc này để đảm bảo khi mình PR từ nhánh cá nhân vào trong nhánh chính sẽ không bị **"CONFLICT CODE"**)
 5) Tạo pull request để merge code từ nhánh đang làm việc vào lại nhánh trước đó mình đã rẽ ra( vd Development)
