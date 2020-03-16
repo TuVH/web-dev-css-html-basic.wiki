@@ -1,8 +1,8 @@
-1) Trước khi làm 1 task nào đó bất kỳ. Phải hỏi để xác định sẽ làm việc dựa vào nhánh nào (vd Development)
+_1) Trước khi làm 1 task nào đó bất kỳ. Phải hỏi để xác định sẽ làm việc dựa vào nhánh nào (vd Development)_
 
-2) Nên pull latest code của nhánh xác định trên về và sau đó rẽ nhánh (tạo nhánh mới) từ nhánh đó. Và bắt đầu update code.
+_2) Nên pull latest code của nhánh xác định trên về và sau đó rẽ nhánh (tạo nhánh mới) từ nhánh đó. Và bắt đầu update code._
 
-3) Cuối ngày, hãy commit nhánh mới của mình + code mới lên.
+_3) Cuối ngày, hãy commit nhánh mới của mình + code mới lên._
 
 4) Sau khi xong task + test ok. Check 2 việc:
   - Tất cả commit trong nhánh hiện tại đã được push lên chưa. Nếu chưa thì Push commit lên server
